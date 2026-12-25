@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "io.github.halfschooledition.subterroussable.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["LucentGlassRendererMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

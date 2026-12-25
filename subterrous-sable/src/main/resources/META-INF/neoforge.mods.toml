@@ -1,0 +1,40 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "All Rights Reserved"
+
+[[mods]]
+modId = "subterroussable"
+version = "1.0.0"
+displayName = "Subterrous x Sable Patch"
+description = "Fixes the lucent glass and pane glow on Sable sub-levels."
+
+[[mixins]]
+config = "subterroussable.mixins.json"
+
+[[dependencies.subterroussable]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.subterroussable]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.subterroussable]]
+modId = "subterrous"
+type = "required"
+versionRange = "[1.0.2,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.subterroussable]]
+modId = "sable"
+type = "required"
+versionRange = "[2.0.0,)"
+ordering = "AFTER"
+side = "BOTH"

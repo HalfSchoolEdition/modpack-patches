@@ -1,0 +1,40 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "All Rights Reserved"
+
+[[mods]]
+modId = "tidalclawssable"
+version = "1.0.0"
+displayName = "Tidal Claws x Sable Patch"
+description = "Makes the Cataclysm Tidal Claws hook work on Sable sub-levels."
+
+[[mixins]]
+config = "tidalclawssable.mixins.json"
+
+[[dependencies.tidalclawssable]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.tidalclawssable]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.tidalclawssable]]
+modId = "cataclysm"
+type = "required"
+versionRange = "[3.33,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.tidalclawssable]]
+modId = "sable"
+type = "required"
+versionRange = "[2.0.0,)"
+ordering = "AFTER"
+side = "BOTH"

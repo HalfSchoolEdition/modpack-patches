@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "package": "io.github.halfschooledition.tidalclawssable.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["TidalHookMixin"],
+  "client": ["TidalHookRendererMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
